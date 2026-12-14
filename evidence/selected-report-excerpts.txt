@@ -1,0 +1,52 @@
+Privacy-safe selected values transcribed from original July 2026 exports.
+Not a complete transcript; sensitive identifiers omitted.
+
+[file1.txt — functional levels]
+DomainMode : Windows2016Domain
+ForestMode : Windows2016Forest
+
+[file2.txt — DHCP failover]
+AutoStateTransition : False
+EnableAuth          : True
+LoadBalancePercent  : 50
+MaxClientLeadTime   : 01:00:00
+Mode                : LoadBalance
+State               : Normal
+IsAuthorized        : True
+
+[file3.txt — WINS]
+Partner replication count: 0
+Communication failures: 3
+Total No of records displayed : 0
+Database retrieve operation failed with some or all servers.
+
+[file4.txt — DNS]
+ScavengingState : False
+GlobalNames configuration — Enable : False
+
+[file5.txt — remote access]
+VpnStatus          : Installed
+DAStatus           : Uninstalled
+VpnS2SStatus       : Uninstalled
+IPAssignmentMethod : Dhcp
+AuthenticationType : Windows
+Connection details: no output
+
+[file6.txt — DFS]
+Namespace type: Domain V2
+Namespace state: Online
+Four folder targets: Online
+Replication group folder state: Normal
+
+[file10.txt — storage]
+IsConnected         : True
+DriveLetter         : X
+FileSystem          : NTFS
+Size                : 53669261312
+OptimizedFilesCount : 0
+SavedSpace          : 0
+SavingsRate         : 0
+
+[file11.txt — WSUS]
+WSUS_SYNCHRONIZATION: no output
+WSUS_AUTO_SYNCHRONIZATION: False
