@@ -88,6 +88,8 @@ Two original Performance Monitor screenshots captured total processor time over 
 
 The values are transcribed from the reviewed screenshots, not newly collected measurements. These short CPU samples cannot establish production capacity or sustained performance. The raw screenshots have not been uploaded.
 
+![Reconstructed CPU baseline comparison](assets/performance-baseline.svg)
+
 [Baseline values (CSV)](evidence/performance-baseline.csv)
 
 ## Troubleshooting and operational acceptance
