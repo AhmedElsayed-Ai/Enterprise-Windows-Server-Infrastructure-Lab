@@ -122,3 +122,9 @@ Windows infrastructure administration, AD and GPO interpretation, network-servic
 ## Scope and evidence limitations
 
 This is academic lab work, not a production implementation. The source exports contain sensitive identifiers and certificate data; the public repository uses selective excerpts and summaries rather than raw dumps. No new live tests were performed during preparation of this portfolio. Outstanding validation is explicitly recorded rather than reported as completed.
+
+## Languages, tools and evidence status
+
+**Languages and file formats:** PowerShell, CSV, SVG, Markdown.
+
+Original report inventory (15 artifacts), selected privacy-safe excerpts and two measured CPU baseline rows; reconstructed architecture and performance diagrams. The diagnostic script is a new read-only reference, not live tested. Raw source reports are withheld for privacy.
