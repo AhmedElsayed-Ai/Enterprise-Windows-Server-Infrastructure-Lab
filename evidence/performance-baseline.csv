@@ -1,0 +1,3 @@
+server,counter,duration_seconds,average_percent,minimum_percent,maximum_percent,last_percent
+SERVER1,% Processor Time (_Total),100,0.993,0.000,8.173,1.235
+SERVER2,% Processor Time (_Total),100,0.850,0.000,7.698,0.349
