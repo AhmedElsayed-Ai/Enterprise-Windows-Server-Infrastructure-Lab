@@ -2,7 +2,7 @@
 
 **Ahmed Elsayed · triOS College · Academic infrastructure lab · July 2026**
 
-[Ahmed Elsayed — Personal Website & Technical Portfolio](https://ahmedelsayed-ai.github.io/AhmedElsayed-Ai/)
+[Ahmed Elsayed — Personal Website & Technical Portfolio](https://ahmedelsayed.ca/)
 
 An integrated two-server Windows Server 2022 lab covering identity, Group Policy, network services, deployment, certificate services, file services, remote access, storage and performance monitoring. My focus is on service dependencies, configuration verification and evidence-based troubleshooting rather than treating a configured feature as proof of operational readiness.
 
